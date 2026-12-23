@@ -1,6 +1,6 @@
 # Six-site enterprise WAN in Cisco Packet Tracer
 
-How does a PC in Portugal get an IP address from France and reach a web server in Argentina? This CSE421 project models that journey across six LANs. It combines RIPv2, static routing and DHCP relay in one simulated wide area network.
+How does a PC in Portugal get an IP address from France and reach a web server in Argentina? This project models that journey across six LANs. It combines RIPv2, static routing and DHCP relay in one simulated wide area network.
 
 [Open the simulation file](simulation/six-site-wan.pkt) · [Read the illustrated guide](docs/network-guide.pdf) · [Follow the lab](docs/walkthrough.md)
 
