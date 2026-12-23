@@ -1,0 +1,19 @@
+! R-Brazil | Cisco Packet Tracer
+enable
+configure terminal
+hostname R-Brazil
+!
+interface G0/0
+ ip address 12.89.2.1 255.255.255.0
+ no shutdown
+exit
+!
+interface S0/0/0
+ ip address 12.89.6.154 255.255.255.252
+ no shutdown
+exit
+!
+ip route 0.0.0.0 0.0.0.0 12.89.6.153
+!
+end
+write memory

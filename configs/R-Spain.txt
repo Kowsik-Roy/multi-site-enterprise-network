@@ -1,0 +1,38 @@
+! R-Spain | Cisco Packet Tracer
+enable
+configure terminal
+hostname R-Spain
+!
+interface G0/0
+ ip address 12.89.6.1 255.255.255.128
+ ip helper-address 12.89.4.1
+ no shutdown
+exit
+!
+interface G0/1
+ ip address 12.89.6.131 255.255.255.248
+ no shutdown
+exit
+!
+interface S0/0/0
+ ip address 12.89.6.142 255.255.255.252
+ no shutdown
+exit
+!
+interface S0/0/1
+ ip address 12.89.6.145 255.255.255.252
+ no shutdown
+exit
+!
+router rip
+ version 2
+ no auto-summary
+ network 12.0.0.0
+ redistribute static metric 1
+exit
+ip route 12.89.0.0 255.255.254.0 12.89.6.141
+ip route 12.89.3.0 255.255.255.0 12.89.6.129
+ip route 12.89.2.0 255.255.255.0 12.89.6.129
+!
+end
+write memory

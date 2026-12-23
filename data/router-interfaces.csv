@@ -1,0 +1,20 @@
+Router,Interface,IPv4 address,Prefix,Subnet mask,Segment
+R-Portugal,G0/0,12.89.0.1,23,255.255.254.0,Portugal
+R-Brazil,G0/0,12.89.2.1,24,255.255.255.0,Brazil
+R-Argentina,G0/0,12.89.3.1,24,255.255.255.0,Argentina
+R-France,G0/0,12.89.4.1,24,255.255.255.0,France
+R-Germany,G0/0,12.89.5.1,24,255.255.255.0,Germany
+R-Spain,G0/0,12.89.6.1,25,255.255.255.128,Spain
+R-Argentina,G0/1,12.89.6.129,29,255.255.255.248,Shared transit
+R-France,G0/1,12.89.6.130,29,255.255.255.248,Shared transit
+R-Spain,G0/1,12.89.6.131,29,255.255.255.248,Shared transit
+R-France,S0/0/0,12.89.6.137,30,255.255.255.252,France – Portugal
+R-Portugal,S0/0/0,12.89.6.138,30,255.255.255.252,France – Portugal
+R-Portugal,S0/0/1,12.89.6.141,30,255.255.255.252,Portugal – Spain
+R-Spain,S0/0/0,12.89.6.142,30,255.255.255.252,Portugal – Spain
+R-Germany,S0/0/0,12.89.6.146,30,255.255.255.252,Spain – Germany
+R-Spain,S0/0/1,12.89.6.145,30,255.255.255.252,Spain – Germany
+R-France,S0/0/1,12.89.6.150,30,255.255.255.252,Germany – France
+R-Germany,S0/0/1,12.89.6.149,30,255.255.255.252,Germany – France
+R-Argentina,S0/0/0,12.89.6.153,30,255.255.255.252,Argentina – Brazil
+R-Brazil,S0/0/0,12.89.6.154,30,255.255.255.252,Argentina – Brazil

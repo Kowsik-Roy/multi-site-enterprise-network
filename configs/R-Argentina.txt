@@ -1,0 +1,33 @@
+! R-Argentina | Cisco Packet Tracer
+enable
+configure terminal
+hostname R-Argentina
+!
+interface G0/0
+ ip address 12.89.3.1 255.255.255.0
+ no shutdown
+exit
+!
+interface G0/1
+ ip address 12.89.6.129 255.255.255.248
+ no shutdown
+exit
+!
+interface S0/0/0
+ ip address 12.89.6.153 255.255.255.252
+ no shutdown
+exit
+!
+ip route 12.89.4.0 255.255.255.0 12.89.6.130
+ip route 12.89.6.0 255.255.255.128 12.89.6.131
+ip route 12.89.5.0 255.255.255.0 12.89.6.131
+ip route 12.89.0.0 255.255.254.0 12.89.6.130
+ip route 12.89.6.136 255.255.255.252 12.89.6.130
+ip route 12.89.6.140 255.255.255.252 12.89.6.131
+ip route 12.89.6.144 255.255.255.252 12.89.6.131
+ip route 12.89.6.148 255.255.255.252 12.89.6.130
+ip route 12.89.5.0 255.255.255.0 12.89.6.130
+ip route 12.89.2.0 255.255.255.0 12.89.6.154
+!
+end
+write memory

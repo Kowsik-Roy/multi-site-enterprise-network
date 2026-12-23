@@ -1,0 +1,29 @@
+! R-Germany | Cisco Packet Tracer
+enable
+configure terminal
+hostname R-Germany
+!
+interface G0/0
+ ip address 12.89.5.1 255.255.255.0
+ ip helper-address 12.89.4.1
+ no shutdown
+exit
+!
+interface S0/0/0
+ ip address 12.89.6.146 255.255.255.252
+ no shutdown
+exit
+!
+interface S0/0/1
+ ip address 12.89.6.149 255.255.255.252
+ no shutdown
+exit
+!
+router rip
+ version 2
+ no auto-summary
+ network 12.0.0.0
+exit
+!
+end
+write memory
